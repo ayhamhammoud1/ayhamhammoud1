@@ -95,6 +95,20 @@
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayhamhammoud1/ayhamhammoud1/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ayhamhammoud1/ayhamhammoud1/output/github-snake.svg" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/ayhamhammoud1/ayhamhammoud1/output/github-snake-dark.svg" />
+</picture>
+
+</div>
+
+---
+
 ## 🎯 Current Goals
 
 - [x] Build a solid foundation in programming fundamentals
